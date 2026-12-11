@@ -1,0 +1,1 @@
+Six supplied photos are included. pool.jpg duplicates hero.jpg for the pool section. Add lawn.jpg, bedroom.jpg, projector.jpg, campfire.jpg or canal.jpg later. design-preview.jpg is illustrative and is shown only in its own gallery filter.
